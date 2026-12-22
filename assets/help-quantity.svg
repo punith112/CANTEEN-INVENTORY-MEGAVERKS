@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">Quantity and unit examples</title><desc id="desc">500 grams becomes 0.5 kg, one dozen eggs becomes 12 pieces, and one bundle uses the conversion configured in the item master.</desc>
+<rect width="960" height="430" rx="24" fill="#111816"/>
+<g font-family="Arial,sans-serif">
+<text x="40" y="52" font-size="25" font-weight="700" fill="#fff">Choose a quantity and a unit — the app converts it</text>
+<text x="40" y="80" font-size="15" fill="#b4c0ba">Only compatible units appear for each item.</text>
+<g transform="translate(40 112)">
+<rect width="280" height="250" rx="16" fill="#fff"/>
+<text x="22" y="43" font-size="17" font-weight="700" fill="#111816">Rice / flour / dal</text>
+<text x="22" y="82" font-size="13" fill="#617068">ENTERED QUANTITY</text>
+<rect x="22" y="99" width="105" height="55" rx="9" fill="#f3f5f2"/><text x="74" y="135" text-anchor="middle" font-size="24" font-weight="700" fill="#111816">500</text>
+<rect x="139" y="99" width="118" height="55" rx="9" fill="#f3f5f2"/><text x="198" y="134" text-anchor="middle" font-size="18" fill="#111816">grams</text>
+<text x="22" y="199" font-size="24" font-weight="700" fill="#008f6c">= 0.5 kg deducted</text>
+<text x="22" y="228" font-size="13" fill="#617068">Stock remains recorded in kg.</text>
+</g>
+<g transform="translate(340 112)">
+<rect width="280" height="250" rx="16" fill="#fff"/>
+<text x="22" y="43" font-size="17" font-weight="700" fill="#111816">Eggs / counted goods</text>
+<text x="22" y="82" font-size="13" fill="#617068">ENTERED QUANTITY</text>
+<rect x="22" y="99" width="105" height="55" rx="9" fill="#f3f5f2"/><text x="74" y="135" text-anchor="middle" font-size="24" font-weight="700" fill="#111816">1</text>
+<rect x="139" y="99" width="118" height="55" rx="9" fill="#f3f5f2"/><text x="198" y="134" text-anchor="middle" font-size="18" fill="#111816">dozen</text>
+<text x="22" y="199" font-size="24" font-weight="700" fill="#008f6c">= 12 pieces</text>
+<text x="22" y="228" font-size="13" fill="#617068">A tray can use 30 pieces if configured.</text>
+</g>
+<g transform="translate(640 112)">
+<rect width="280" height="250" rx="16" fill="#fff"/>
+<text x="22" y="43" font-size="17" font-weight="700" fill="#111816">Bundles / bags / packets</text>
+<rect x="22" y="75" width="236" height="79" rx="9" fill="#e4f8f0"/>
+<text x="140" y="108" text-anchor="middle" font-size="23" font-weight="700" fill="#111816">1 bundle</text>
+<text x="140" y="137" text-anchor="middle" font-size="16" fill="#008f6c">= configured weight</text>
+<text x="22" y="188" font-size="14" fill="#617068">Admin sets this in Item master.</text>
+<text x="22" y="213" font-size="14" fill="#617068">Example: 1 bundle = 0.25 kg.</text>
+<text x="22" y="238" font-size="14" fill="#617068">The app never guesses a bundle size.</text>
+</g>
+</g>
+</svg>

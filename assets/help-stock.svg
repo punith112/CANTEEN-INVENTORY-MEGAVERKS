@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">Stock inward and physical count examples</title><desc id="desc">Two 25 kg bags add 50 kg. A physical count of 10.5 kg against a system balance of 12 kg creates a minus 1.5 kg adjustment without deleting history.</desc>
+<rect width="960" height="430" rx="24" fill="#f3f5f2"/>
+<g font-family="Arial,sans-serif" fill="#111816">
+<text x="40" y="52" font-size="25" font-weight="700">Adding stock and correcting a balance</text>
+<text x="40" y="80" font-size="15" fill="#617068">Every confirmed entry is preserved in the stock ledger.</text>
+<g transform="translate(40 112)">
+<rect width="420" height="250" rx="16" fill="#fff" stroke="#d6ddd8"/>
+<text x="24" y="43" font-size="19" font-weight="700">Purchase example — 2 bags of rice</text>
+<text x="24" y="80" font-size="13" fill="#617068">SUPPLIER</text><text x="150" y="80" font-size="15">ABC Traders</text>
+<rect x="24" y="101" width="372" height="55" rx="9" fill="#f3f5f2"/>
+<text x="40" y="135" font-size="16">Idli rice</text><text x="210" y="135" font-size="16">2 bags</text><text x="310" y="135" font-size="16">25 kg / bag</text>
+<text x="24" y="201" font-size="26" font-weight="700" fill="#008f6c">Stock added: +50 kg</text>
+<text x="24" y="229" font-size="13" fill="#617068">Review bill rows before confirming.</text>
+</g>
+<g transform="translate(500 112)">
+<rect width="420" height="250" rx="16" fill="#fff" stroke="#d6ddd8"/>
+<text x="24" y="43" font-size="19" font-weight="700">Physical count example</text>
+<text x="24" y="84" font-size="15" fill="#617068">System stock</text><text x="355" y="84" text-anchor="end" font-size="20" font-weight="700">12 kg</text>
+<text x="24" y="124" font-size="15" fill="#617068">Actually counted</text><text x="355" y="124" text-anchor="end" font-size="20" font-weight="700">10.5 kg</text>
+<line x1="24" y1="148" x2="396" y2="148" stroke="#d6ddd8"/>
+<text x="24" y="195" font-size="26" font-weight="700" fill="#a44b18">Adjustment: −1.5 kg</text>
+<text x="24" y="229" font-size="13" fill="#617068">The original history is not overwritten.</text>
+</g>
+</g>
+</svg>

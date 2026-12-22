@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">Four steps for a daily meal entry</title><desc id="desc">Choose Breakfast, enter 90 plates, add Idli rice and select the quantity and unit, then choose Ramesh and confirm the stock issue.</desc>
+<rect width="960" height="430" rx="24" fill="#f3f5f2"/>
+<g font-family="Arial,sans-serif" fill="#111816">
+<text x="40" y="52" font-size="25" font-weight="700">Daily meal entry — breakfast example</text>
+<text x="40" y="80" font-size="15" fill="#617068">Follow the same four steps for Lunch, Snacks and Dinner.</text>
+<g transform="translate(40 112)">
+<rect width="200" height="250" rx="16" fill="#fff" stroke="#d6ddd8"/>
+<circle cx="30" cy="30" r="18" fill="#00d9a3"/><text x="30" y="36" text-anchor="middle" font-size="18" font-weight="700">1</text>
+<text x="20" y="78" font-size="18" font-weight="700">Choose the meal</text>
+<rect x="20" y="102" width="160" height="48" rx="10" fill="#111816"/><text x="100" y="132" text-anchor="middle" font-size="16" fill="#fff">Breakfast</text>
+<text x="20" y="180" font-size="14" fill="#617068">Only the meal you select</text><text x="20" y="201" font-size="14" fill="#617068">is changed.</text>
+</g>
+<g transform="translate(260 112)">
+<rect width="200" height="250" rx="16" fill="#fff" stroke="#d6ddd8"/>
+<circle cx="30" cy="30" r="18" fill="#00d9a3"/><text x="30" y="36" text-anchor="middle" font-size="18" font-weight="700">2</text>
+<text x="20" y="78" font-size="18" font-weight="700">Enter plates</text>
+<text x="20" y="112" font-size="13" fill="#617068">PLATES SERVED</text>
+<rect x="20" y="126" width="160" height="55" rx="10" fill="#fff" stroke="#aebcb3"/><text x="38" y="162" font-size="26" font-weight="700">90</text>
+<text x="20" y="211" font-size="14" fill="#617068">Prepared and leftover</text><text x="20" y="232" font-size="14" fill="#617068">are optional.</text>
+</g>
+<g transform="translate(480 112)">
+<rect width="200" height="250" rx="16" fill="#fff" stroke="#d6ddd8"/>
+<circle cx="30" cy="30" r="18" fill="#00d9a3"/><text x="30" y="36" text-anchor="middle" font-size="18" font-weight="700">3</text>
+<text x="20" y="78" font-size="18" font-weight="700">Add items</text>
+<rect x="20" y="101" width="160" height="46" rx="9" fill="#e4f8f0"/><text x="32" y="130" font-size="15" font-weight="700">Idli rice</text>
+<rect x="20" y="161" width="75" height="45" rx="8" fill="#fff" stroke="#aebcb3"/><text x="57" y="190" text-anchor="middle" font-size="18">2.5</text>
+<rect x="103" y="161" width="77" height="45" rx="8" fill="#fff" stroke="#aebcb3"/><text x="141" y="190" text-anchor="middle" font-size="16">kg</text>
+<text x="20" y="231" font-size="13" fill="#617068">Use + / − or type a quantity.</text>
+</g>
+<g transform="translate(700 112)">
+<rect width="220" height="250" rx="16" fill="#111816"/>
+<circle cx="30" cy="30" r="18" fill="#00d9a3"/><text x="30" y="36" text-anchor="middle" font-size="18" font-weight="700">4</text>
+<text x="20" y="78" font-size="18" font-weight="700" fill="#fff">Receive &amp; confirm</text>
+<rect x="20" y="101" width="180" height="45" rx="8" fill="#25352d"/><text x="34" y="130" font-size="15" fill="#fff">Ramesh</text>
+<rect x="20" y="168" width="180" height="52" rx="9" fill="#00d9a3"/><text x="110" y="200" text-anchor="middle" font-size="15" font-weight="700">Confirm &amp; issue</text>
+</g>
+</g>
+</svg>
